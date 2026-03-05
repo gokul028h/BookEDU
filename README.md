@@ -51,49 +51,6 @@ Other Tools
 
 ---
 
-## 📂 Project Structure
-
-BookEDU
-│
-├── public
-│   ├── index.html
-│   ├── favicon.ico
-│   ├── manifest.json
-│   └── images
-│
-├── src
-│   ├── components
-│   │   ├── Navbar.js
-│   │   ├── Layout.js
-│   │   ├── LoginForm.js
-│   │   ├── SignupForm.js
-│   │   └── Loading.js
-│   │
-│   ├── context
-│   │   ├── BookingContext.js
-│   │   ├── ProfileContext.js
-│   │   └── WalletContext.js
-│   │
-│   ├── pages
-│   │   ├── Home.js
-│   │   ├── Dashboard.js
-│   │   ├── Booking.js
-│   │   ├── BookingHistory.js
-│   │   ├── Wallet.js
-│   │   ├── AddMoneyUPI.js
-│   │   ├── Profile.js
-│   │   └── ContactUs.js
-│   │
-│   ├── assets
-│   │
-│   ├── App.js
-│   └── index.js
-│
-├── package.json
-└── README.md
-
----
-
 ## ⚙️ Installation & Setup
 
 1. Clone the repository
