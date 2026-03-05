@@ -1,70 +1,153 @@
-# Getting Started with Create React App
+# BOOK-ED 📚
+### A Resource Sharing Web App for Open-Book Exams
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+BOOK-ED is a centralized and student-friendly web platform designed to help students share academic resources such as notes, textbooks, and previous question papers. The platform is mainly intended to support students during open-book examinations by providing quick access to study materials.
 
-## Available Scripts
+This project was developed using React.js, HTML, CSS, and JavaScript to create a simple and accessible resource-sharing platform.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 🔐 User Authentication  
+  Login and Signup system for users.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- 📚 Resource Sharing  
+  Upload study materials such as notes, books, and question papers.
 
-### `npm test`
+- 🔎 Browse Resources  
+  Students can explore available resources.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 📥 Download Materials  
+  Easily download uploaded study materials.
 
-### `npm run build`
+- 👤 User Profile  
+  View and manage user information.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- 💰 Wallet System  
+  Users can add money and manage their wallet.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- 📖 Booking System  
+  Resource booking and viewing booking history.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- 📊 Dashboard  
+  Overview of user activities.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠️ Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Other Tools
+- Node.js
+- npm
+- Git
+- GitHub
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 📂 Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+BookEDU
+│
+├── public
+│   ├── index.html
+│   ├── favicon.ico
+│   ├── manifest.json
+│   └── images
+│
+├── src
+│   ├── components
+│   │   ├── Navbar.js
+│   │   ├── Layout.js
+│   │   ├── LoginForm.js
+│   │   ├── SignupForm.js
+│   │   └── Loading.js
+│   │
+│   ├── context
+│   │   ├── BookingContext.js
+│   │   ├── ProfileContext.js
+│   │   └── WalletContext.js
+│   │
+│   ├── pages
+│   │   ├── Home.js
+│   │   ├── Dashboard.js
+│   │   ├── Booking.js
+│   │   ├── BookingHistory.js
+│   │   ├── Wallet.js
+│   │   ├── AddMoneyUPI.js
+│   │   ├── Profile.js
+│   │   └── ContactUs.js
+│   │
+│   ├── assets
+│   │
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+└── README.md
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## ⚙️ Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Clone the repository
 
-### Analyzing the Bundle Size
+git clone https://github.com/yourusername/book-ed.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+2. Navigate to the project folder
 
-### Making a Progressive Web App
+cd BookEDU
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+3. Install dependencies
 
-### Advanced Configuration
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+4. Run the development server
 
-### Deployment
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The application will run on:
 
-### `npm run build` fails to minify
+http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📸 Pages in the Application
+
+- Home Page
+- Login Page
+- Signup Page
+- Dashboard
+- Booking Page
+- Booking History
+- Wallet Page
+- Profile Page
+- Contact Us
+
+---
+
+## 🔮 Future Enhancements
+
+- Search and filter functionality
+- Resource ratings and reviews
+- Bookmarking resources
+- Chat between students
+- AI-powered study material recommendations
+
+---
+
+## 👨‍💻 Author
+
+Gokul Raj
+
+---
+
+## 📜 License
+
+This project is for educational purposes.
